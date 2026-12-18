@@ -18,10 +18,10 @@ Software Engineer @ [Rover](https://www.rover.io)
 | | |
 | :--- | :--- |
 | 📱 **Fin** | Budget & expense tracker · [iOS](https://apps.apple.com/ca/app/fin-budget-expense-tracker/id6824338041) · [Web](https://usefinapp.com) · Android coming soon |
-| 🧠 [Factly](https://apps.apple.com/ca/app/factly/id6758357204) | Daily facts for curious minds |
+| 🧠 **Factly** | Daily facts for curious minds · [iOS](https://apps.apple.com/ca/app/factly/id6758357204) |
 | 📖 **Mileage Logbook** | Canadian Maple Press · [2026](https://www.amazon.ca/dp/B0H795MZWJ) · [2027](https://www.amazon.ca/dp/B0HJFTYT7Y) |
-| 🏙️ [Undo Toronto](https://supabase.com/builderday/city/toronto/p/undo-toronto) | Supabase Builder Day · voted 6th of 85 in Toronto |
-| 🧩 [LiquidJS](https://github.com/harttle/liquidjs) | Open source · [PR #1003](https://github.com/harttle/liquidjs/pull/1003) · [PR #1026](https://github.com/harttle/liquidjs/pull/1026) |
+| 🏙️ **Undo Toronto** | Voted 6th of 85 in Toronto · [Supabase Builder Day](https://supabase.com/builderday/city/toronto/p/undo-toronto) |
+| 🧩 **LiquidJS** | Open source contributor · [PR #1003](https://github.com/harttle/liquidjs/pull/1003) · [PR #1026](https://github.com/harttle/liquidjs/pull/1026) |
 
 ### when I'm not at my desk
 
